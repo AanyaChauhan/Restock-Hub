@@ -1,0 +1,22 @@
+{
+  "name": "restock-hub",
+  "version": "1.0.0",
+  "description": "Restock App will see where it lands me maybe somewhere beautiful\r LETS BE LOKI AND MAKE SOME CONFLICT",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "hello": "echo \"Hello Restock\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AanyaChauhan/Restock-Hub.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/AanyaChauhan/Restock-Hub/issues"
+  },
+  "homepage": "https://github.com/AanyaChauhan/Restock-Hub#readme"
+}
