@@ -5,7 +5,9 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "hello": "echo \"Hello Restock\""
+    "hello": "echo \"Hello Restock\"",
+    "build": "tsc",
+    "start": "node dist/hello.js"
   },
   "repository": {
     "type": "git",
